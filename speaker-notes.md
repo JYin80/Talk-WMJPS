@@ -82,7 +82,7 @@ There is more than one way for work to matter. The first is to add a new directi
 
 *On screen: Another way: it rewires the network.*
 
-The importance of a piece of mathematical work shows in how much it changes the structure and the links inside the network. Take the work of Green and Tao, who showed that the primes contain arbitrarily long arithmetic progressions. They built this link, and its lasting effect is that the primes became tightly joined to Szemerédi’s theorem and the tools of additive combinatorics and ergodic theory. Work matters by its place in the whole system, more than by the single statement it proves. One paper alone may not count for much; a group of papers can change the structure.
+The second way for work to matter: it changes the links inside the network. Elliptic curves and modular forms were two fields that looked far apart. In the 1950s Taniyama and Shimura guessed that they are tied together. In 1995 Wiles, with Taylor, proved the key part of that guess, and Fermat’s Last Theorem came out as a consequence. The famous statement is the bonus. The lasting effect is the link: the two fields have been tightly joined ever since. Work matters by its place in the whole system, more than by the single statement it proves.
 
 ## 16. Both Moves Work at Every Scale
 
